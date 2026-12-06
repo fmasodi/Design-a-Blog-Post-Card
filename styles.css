@@ -1,0 +1,53 @@
+
+body {
+  background-color: #e8eef5;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+}
+
+.blog-post-card {
+  background-color: white;
+  border-radius: 15px;
+  width: 350px;
+  max-width: 100%;
+  text-align: center;
+  margin: 30px auto;
+  overflow: hidden;
+  box-shadow: 0 4px 12px #cccccc;
+}
+
+.post-img {
+  width: 100%;
+  border-bottom: 4px solid #2563eb;
+  display: block;
+}
+
+.post-content {
+  padding: 20px;
+}
+
+.post-title {
+  color: #243b53;
+  margin: 15px;
+  font-size: 24px;
+}
+
+.post-excerpt {
+  color: #52667a;
+  margin: 15px;
+  line-height: 1.6;
+}
+
+.read-more {
+  color: white;
+  background-color: #2563eb;
+  margin: 10px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.read-more:hover {
+  background-color: #163e9e;
+}
